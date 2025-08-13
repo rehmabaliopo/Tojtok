@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TikTok Demo (Educational Only)</title>
+    <style>
+        body { font-family: Arial; text-align: center; margin-top: 50px; }
+        .login-box { width: 300px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 10px; }
+        input { width: 100%; padding: 10px; margin: 10px 0; }
+        button { background: #FE2C55; color: white; border: none; padding: 10px; width: 100%; }
+    </style>
+</head>
+<body>
+    <div class="login-box">
+        <h2>TikTok</h2>
+        <p style="color: red;">⚠️ DEMO PAGE - NOT REAL</p>
+        <input type="text" placeholder="Username/Email">
+        <input type="password" placeholder="Password">
+        <button>Log in</button>
+    </div>
+</body>
+</html>
